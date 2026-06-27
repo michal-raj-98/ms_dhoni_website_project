@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="MS Dhoni – Captain Cool. A tribute to the greatest cricket captain India has ever seen. Explore his legendary career, records, and iconic moments." />
+  <title>MS Dhoni – Captain Cool | The Legend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-brand">
+      <span class="nav-num">07</span>
+      <span class="nav-name">MSD</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#stats" class="nav-link">Stats</a></li>
+      <li><a href="#timeline" class="nav-link">Journey</a></li>
+      <li><a href="#achievements" class="nav-link">Trophies</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#quotes" class="nav-link">Quotes</a></li>
+      <li><a href="#poll" class="nav-link">Fan Poll</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-glow"></div>
+    </div>
+
+    <div class="hero-layout">
+      <!-- LEFT: Text -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Cricket Legend &middot; India
+        </div>
+        <h1 class="hero-title">
+          <span class="title-small">Mahendra Singh</span>
+          <span class="title-big">DHONI</span>
+          <span class="title-tag">#CaptainCool</span>
+        </h1>
+        <p class="hero-subtitle">
+          The man who never lost his calm. From Ranchi to the World Cup podium —
+          a journey that redefined cricket forever.
+        </p>
+        <div class="hero-cta">
+          <a href="#stats" class="btn btn-primary" id="heroCta">Explore Legacy</a>
+          <a href="#timeline" class="btn btn-ghost">His Journey</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Photo -->
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-glow"></div>
+        <div class="hero-photo-ring"></div>
+        <img src="dhoni.png" alt="MS Dhoni – Captain Cool" class="hero-photo" id="heroPhoto" />
+        <div class="hero-photo-badge">
+          <span class="hero-photo-num">07</span>
+          <span class="hero-photo-label">Captain Cool</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ── TICKER ── -->
+  <div class="ticker-wrap">
+    <div class="ticker" id="ticker">
+      <span>🏆 ICC T20 World Cup 2007</span>
+      <span>🏆 ICC World Cup 2011</span>
+      <span>🏆 ICC Champions Trophy 2013</span>
+      <span>🏏 10,773 ODI Runs</span>
+      <span>🧤 829 Career Dismissals</span>
+      <span>👑 India's Most Successful Captain</span>
+      <span>⚡ 4 IPL Titles (+ 1 more)</span>
+      <span>🌟 Only Captain to win all 3 ICC Trophies</span>
+      <span>🎯 200 ODI wins as Captain</span>
+      <span>🏅 Padma Bhushan Awardee</span>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Man Behind the Legend</span>
+        <h2 class="section-title">Who is MSD?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image-card">
+            <div class="about-image-inner about-image-inner--photo">
+              <img src="dhoni_about.png" alt="MS Dhoni – India Blue Jersey" class="about-real-photo" />
+            </div>
+            <div class="about-card-info">
+              <div class="info-item"><span class="info-label">Born</span><span class="info-val">July 7, 1981</span>
+              </div>
+              <div class="info-item"><span class="info-label">From</span><span class="info-val">Ranchi, Jharkhand</span>
+              </div>
+              <div class="info-item"><span class="info-label">Role</span><span
+                  class="info-val">Wicketkeeper-Batsman</span></div>
+              <div class="info-item"><span class="info-label">Bats</span><span class="info-val">Right-handed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-lead">
+            Mahendra Singh Dhoni, widely known as MSD or <em>Captain Cool</em>, is one of the most celebrated
+            cricketers of all time. Born in Ranchi on July 7, 1981, he rose from humble beginnings as a
+            ticket collector to become India's most successful captain.
+          </p>
+          <p>
+            Dhoni is the <strong>only captain in the history of cricket</strong> to have won all three major ICC
+            trophies — the ICC World Twenty20 (2007), the ICC Cricket World Cup (2011), and the
+            ICC Champions Trophy (2013). His cool demeanor under pressure, lightning-fast stumpings,
+            and iconic finishing ability made him a legend unlike any other.
+          </p>
+          <p>
+            Known for explosive batting, safe hands behind the stumps, and extraordinary leadership,
+            Dhoni retired from international cricket on August 15, 2020, leaving behind a legacy
+            that will be remembered for generations.
+          </p>
+          <div class="about-tags">
+            <span class="tag">🧤 Wicketkeeper</span>
+            <span class="tag">🏏 Finisher</span>
+            <span class="tag">👑 Captain</span>
+            <span class="tag">⚡ Leadership</span>
+            <span class="tag">🎯 Tactician</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <section id="stats" class="stats-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Career Numbers</span>
+        <h2 class="section-title">The Statistics</h2>
+      </div>
+      <div class="format-tabs" id="formatTabs">
+        <button class="tab-btn active" data-format="odi" id="tabOdi">ODI</button>
+        <button class="tab-btn" data-format="test" id="tabTest">Test</button>
+        <button class="tab-btn" data-format="t20" id="tabT20">T20I</button>
+        <button class="tab-btn" data-format="ipl" id="tabIpl">IPL</button>
+      </div>
+      <div class="stat-cards" id="statCards"></div>
+      <div class="big-stats">
+        <div class="big-stat"><span class="big-num" data-target="538">0</span><span class="big-label">International
+            Dismissals</span></div>
+        <div class="big-stat"><span class="big-num" data-target="16">0</span><span class="big-label">Years of Intl
+            Cricket</span></div>
+        <div class="big-stat"><span class="big-num" data-target="3">0</span><span class="big-label">ICC Trophies as
+            Captain</span></div>
+        <div class="big-stat"><span class="big-num" data-target="200">0</span><span class="big-label">ODI Wins as
+            Captain</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TIMELINE ── -->
+  <section id="timeline" class="timeline-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Career Milestones</span>
+        <h2 class="section-title">The Journey</h2>
+      </div>
+      <div class="timeline" id="timelineEl"></div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section id="gallery" class="gallery-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Unforgettable Moments</span>
+        <h2 class="section-title">Iconic Innings</h2>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── ACHIEVEMENTS ── -->
+  <section id="achievements" class="achievements-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Glory &amp; Honour</span>
+        <h2 class="section-title">Trophies &amp; Awards</h2>
+      </div>
+      <div class="trophy-grid" id="trophyGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── QUOTES ── -->
+  <section id="quotes" class="quotes-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Words of Wisdom</span>
+        <h2 class="section-title">MSD Speaks</h2>
+      </div>
+      <div class="quote-carousel">
+        <div class="quote-card" id="quoteDisplay">
+          <div class="quote-icon">&ldquo;</div>
+          <p class="quote-text" id="quoteText"></p>
+          <span class="quote-author">&mdash; MS Dhoni</span>
+        </div>
+        <div class="quote-controls">
+          <button class="quote-btn" id="quotePrev" aria-label="Previous quote">&#8592;</button>
+          <div class="quote-dots" id="quoteDots"></div>
+          <button class="quote-btn" id="quoteNext" aria-label="Next quote">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAN POLL ── -->
+  <section id="poll" class="poll-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Community Voice</span>
+        <h2 class="section-title">Fan Poll</h2>
+      </div>
+      <div class="poll-card" id="pollCard">
+        <p class="poll-question" id="pollQuestion"></p>
+        <div class="poll-options" id="pollOptions"></div>
+        <div class="poll-result" id="pollResult" style="display:none">
+          <p class="poll-result-text" id="pollResultText"></p>
+          <div class="poll-bars" id="pollBars"></div>
+          <button class="btn btn-ghost poll-reset" id="pollReset">Vote Again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-num">07</span>
+          <div>
+            <div class="footer-title">MS Dhoni</div>
+            <div class="footer-sub">Captain Cool &middot; Legend Forever</div>
+          </div>
+        </div>
+        <p class="footer-copy">Made with ❤️ by a true Dhoni fan &nbsp;&middot;&nbsp; <em>"Thala for a reason."</em></p>
+        <p class="footer-note">&copy; 2024 MSD Tribute. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">&#8679;</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
